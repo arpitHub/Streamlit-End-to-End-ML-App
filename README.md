@@ -22,7 +22,7 @@ inspect the results — without writing any code.
 - **Relationships** — scatter plots with optional categorical coloring;
   time series datasets also get a value-over-time line chart
 - **Correlation** — Pearson/Spearman heatmap plus a "strongest pairs" table
-- **Full Profiling** — complete [ydata-profiling](https://github.com/ydataai/ydata-profiling)
+- **Full Profiling** — complete [fg-data-profiling](https://github.com/Data-Centric-AI-Community/fg-data-profiling)
   report on demand
 
 ### 🤖 Model Builder
@@ -91,5 +91,5 @@ installs dependencies and launches the app automatically on port 8501.
 - [scikit-learn](https://scikit-learn.org/) — models, preprocessing, metrics
 - [Plotly](https://plotly.com/python/) — interactive charts
 - [pandas](https://pandas.pydata.org/) / [NumPy](https://numpy.org/) — data handling
-- [ydata-profiling](https://github.com/ydataai/ydata-profiling) — automated EDA reports
+- [fg-data-profiling](https://github.com/Data-Centric-AI-Community/fg-data-profiling) — automated EDA reports
 - [pydataset](https://github.com/iamaziz/PyDataset) — sample datasets

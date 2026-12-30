@@ -1,6 +1,6 @@
 import streamlit as st
 import streamlit.components.v1 as components
-from ydata_profiling import ProfileReport
+from data_profiling import ProfileReport
 
 from utils.state import get_state
 from utils.eda_tools import (
@@ -113,7 +113,7 @@ with tab_corr:
 
 with tab_profile:
     st.caption(
-        "Generates a complete ydata-profiling report. Can take a while on large datasets."
+        "Generates a complete data profiling report (fg-data-profiling). Can take a while on large datasets."
     )
     PROFILE_ROW_LIMIT = 20_000
     profile_df = df

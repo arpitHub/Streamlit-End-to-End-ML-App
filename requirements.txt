@@ -3,5 +3,7 @@ pandas
 numpy
 scikit-learn
 plotly
-ydata-profiling
+# ydata-profiling is retired and imports pkg_resources, removed in setuptools 82.
+# Its maintained successor is fg-data-profiling (import data_profiling).
+fg-data-profiling
 pydataset
